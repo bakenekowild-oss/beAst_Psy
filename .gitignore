@@ -1,0 +1,7 @@
+node_modules/
+android/
+dist/
+
+# keep the local voice plugin JS (needed for the npm file: dep)
+!plugins/beast-voice/dist/
+!plugins/beast-voice/dist/**

@@ -1,0 +1,10 @@
+export interface BeastVoicePlugin {
+  warmup(): Promise<{ ttsReady: boolean }>;
+  isAvailable(): Promise<{ tts: boolean; stt: boolean }>;
+  speak(options: { text: string; lang?: string; rate?: number }): Promise<{ spoken: boolean }>;
+  stop(): Promise<void>;
+  listen(options?: { lang?: string }): Promise<{ transcript: string }>;
+  cancelListen(): Promise<void>;
+}
+declare const BeastVoice: BeastVoicePlugin;
+export default BeastVoice;
