@@ -1,7 +1,14 @@
 node_modules/
-android/
+/android/
 dist/
+plugins/beast-voice/android/build/
 
 # keep the local voice plugin JS (needed for the npm file: dep)
 !plugins/beast-voice/dist/
 !plugins/beast-voice/dist/**
+
+# keep the local voice plugin Android native code (needed by `cap sync android`)
+!plugins/beast-voice/android/
+!plugins/beast-voice/android/build.gradle
+!plugins/beast-voice/android/src/
+!plugins/beast-voice/android/src/**
